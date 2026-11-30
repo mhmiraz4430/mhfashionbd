@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://mhfashion.cc.cd/sitemap.xml
